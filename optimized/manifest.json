@@ -1,0 +1,252 @@
+{
+  "count": 49,
+  "before_bytes": 70895067,
+  "after_bytes": 5763607,
+  "files": {
+    "1,5 месяца после операции.jpg": {
+      "path": "optimized/e38638b2d708025ed611.webp",
+      "original_bytes": 4172417,
+      "optimized_bytes": 244830
+    },
+    "14 день.jpg": {
+      "path": "optimized/7ddf5aa2180e48161c5d.webp",
+      "original_bytes": 3669988,
+      "optimized_bytes": 250058
+    },
+    "2 день.jpg": {
+      "path": "optimized/6e366ad872044415fffd.webp",
+      "original_bytes": 2372608,
+      "optimized_bytes": 114104
+    },
+    "23.png": {
+      "path": "optimized/e9eb159ccb536bfbbb8b.webp",
+      "original_bytes": 319522,
+      "optimized_bytes": 24550
+    },
+    "24.png": {
+      "path": "optimized/4cf49ce54be76acad36b.webp",
+      "original_bytes": 622826,
+      "optimized_bytes": 41140
+    },
+    "25.png": {
+      "path": "optimized/a58576725d38c9b033fe.webp",
+      "original_bytes": 840727,
+      "optimized_bytes": 61722
+    },
+    "26.png": {
+      "path": "optimized/3db15a1e41fdb9494c03.webp",
+      "original_bytes": 873095,
+      "optimized_bytes": 63810
+    },
+    "4 день.jpg": {
+      "path": "optimized/30d223577a1c02c06363.webp",
+      "original_bytes": 2587786,
+      "optimized_bytes": 168242
+    },
+    "7 день.jpg": {
+      "path": "optimized/3277e8cfb4053a5c8fc5.webp",
+      "original_bytes": 3778914,
+      "optimized_bytes": 286098
+    },
+    "Месяц после операции.jpg": {
+      "path": "optimized/ab9de56c34488f41820d.webp",
+      "original_bytes": 3668009,
+      "optimized_bytes": 217276
+    },
+    "винты.png": {
+      "path": "optimized/05d8a1088d416d512be6.webp",
+      "original_bytes": 255643,
+      "optimized_bytes": 11504
+    },
+    "врач и студенты-надо на картинках подписать.png": {
+      "path": "optimized/b215f5984282262bedbd.webp",
+      "original_bytes": 471169,
+      "optimized_bytes": 43700
+    },
+    "выписка.jpg": {
+      "path": "optimized/5658eef36e38f1c18c62.webp",
+      "original_bytes": 105521,
+      "optimized_bytes": 100636
+    },
+    "детская щетка.png": {
+      "path": "optimized/d21974381c93c789a568.webp",
+      "original_bytes": 1159702,
+      "optimized_bytes": 39664
+    },
+    "детский вариант питания.jpg": {
+      "path": "optimized/bb003b951e6f5e419fe9.webp",
+      "original_bytes": 183900,
+      "optimized_bytes": 173414
+    },
+    "до после 1.jpg": {
+      "path": "optimized/dad4eeaf0b43eb1936ca.webp",
+      "original_bytes": 522226,
+      "optimized_bytes": 139696
+    },
+    "до после 2.jpg": {
+      "path": "optimized/239e7613b09abc4090a8.webp",
+      "original_bytes": 533345,
+      "optimized_bytes": 138148
+    },
+    "дырки где ранее были зубы.png": {
+      "path": "optimized/c52e273ced8e0ee8288d.webp",
+      "original_bytes": 272098,
+      "optimized_bytes": 14232
+    },
+    "еда после снятия тяг.jpg": {
+      "path": "optimized/cee7a8b6fa809d00bca6.webp",
+      "original_bytes": 210585,
+      "optimized_bytes": 131608
+    },
+    "ершики.jpg": {
+      "path": "optimized/fd1949ba52223a73c0b3.webp",
+      "original_bytes": 2886575,
+      "optimized_bytes": 254574
+    },
+    "жидкий обед.jpg": {
+      "path": "optimized/b42a25497897db8140f5.webp",
+      "original_bytes": 109828,
+      "optimized_bytes": 61248
+    },
+    "жидкий пирожок.jpg": {
+      "path": "optimized/5fa05051d1a6e7ad4e9b.webp",
+      "original_bytes": 101911,
+      "optimized_bytes": 77252
+    },
+    "жидкий хлеб.jpg": {
+      "path": "optimized/24d0884b91eb53b5a98a.webp",
+      "original_bytes": 122291,
+      "optimized_bytes": 81782
+    },
+    "как я ухаживала за брекетами.jpg": {
+      "path": "optimized/dc2db11c6c1287c79d6d.webp",
+      "original_bytes": 458003,
+      "optimized_bytes": 295382
+    },
+    "монопучек.png": {
+      "path": "optimized/b17496825cf9f3c78fb6.webp",
+      "original_bytes": 957313,
+      "optimized_bytes": 27026
+    },
+    "набор всего.jpg": {
+      "path": "optimized/f827ff1fccd19d9d76be.webp",
+      "original_bytes": 2826791,
+      "optimized_bytes": 239868
+    },
+    "нити.jpg": {
+      "path": "optimized/a66399d2639987d93359.webp",
+      "original_bytes": 2709040,
+      "optimized_bytes": 225840
+    },
+    "пельмени.png": {
+      "path": "optimized/190280424f47db96ee8d.webp",
+      "original_bytes": 143990,
+      "optimized_bytes": 12334
+    },
+    "первая еда полностью сьедена.jpg": {
+      "path": "optimized/c72a7899f6dd751559b2.webp",
+      "original_bytes": 111548,
+      "optimized_bytes": 47698
+    },
+    "план анализов.png": {
+      "path": "optimized/0ba2c21673ff438414cf.webp",
+      "original_bytes": 180136,
+      "optimized_bytes": 28274
+    },
+    "план фронт.jpg": {
+      "path": "optimized/161d9e85ea96e7212d1a.webp",
+      "original_bytes": 101222,
+      "optimized_bytes": 83248
+    },
+    "рассечение.jpg": {
+      "path": "optimized/73556b2407b8db0c9e4a.webp",
+      "original_bytes": 105061,
+      "optimized_bytes": 83546
+    },
+    "расширитель в небе.png": {
+      "path": "optimized/1a7bf81138a843ba9e71.webp",
+      "original_bytes": 923621,
+      "optimized_bytes": 60742
+    },
+    "смотрю в зеркало после операции.jpg": {
+      "path": "optimized/fca0f61794b660543796.webp",
+      "original_bytes": 105302,
+      "optimized_bytes": 65600
+    },
+    "спортивный вариант питания.jpg": {
+      "path": "optimized/a7929afd61f9738325f9.webp",
+      "original_bytes": 111253,
+      "optimized_bytes": 80680
+    },
+    "сравнение щетки и оригинала.jpg": {
+      "path": "optimized/8e1d8d5cf87649e91257.webp",
+      "original_bytes": 547870,
+      "optimized_bytes": 116140
+    },
+    "тяги 1.jpg": {
+      "path": "optimized/a75eadd90a84331ebf57.webp",
+      "original_bytes": 427407,
+      "optimized_bytes": 95250
+    },
+    "тяги 2.jpg": {
+      "path": "optimized/e8cec8235a31769fe1dc.webp",
+      "original_bytes": 570651,
+      "optimized_bytes": 121076
+    },
+    "фото 23 2.JPG": {
+      "path": "optimized/bf35c14c4a33548a3847.webp",
+      "original_bytes": 577275,
+      "optimized_bytes": 48452
+    },
+    "фото 23 3.JPG": {
+      "path": "optimized/d3d26ca45904401f5188.webp",
+      "original_bytes": 461975,
+      "optimized_bytes": 68790
+    },
+    "фото 23.JPG": {
+      "path": "optimized/da2dbae7e64909ed5f3e.webp",
+      "original_bytes": 1458600,
+      "optimized_bytes": 111340
+    },
+    "фотопротокол 2.JPG": {
+      "path": "optimized/588a16533152ad4d7701.webp",
+      "original_bytes": 5238078,
+      "optimized_bytes": 122026
+    },
+    "фотопротокол 3.JPG": {
+      "path": "optimized/506e254c90bd32e02b51.webp",
+      "original_bytes": 13087473,
+      "optimized_bytes": 145880
+    },
+    "фотопротокол.JPG": {
+      "path": "optimized/64613b5c5bf56ac618c9.webp",
+      "original_bytes": 4986117,
+      "optimized_bytes": 110846
+    },
+    "хир щетка 2.png": {
+      "path": "optimized/2c929e7340621fd0a183.webp",
+      "original_bytes": 1047932,
+      "optimized_bytes": 25194
+    },
+    "хир щетка.png": {
+      "path": "optimized/a351b4d722901419eb9f.webp",
+      "original_bytes": 1471693,
+      "optimized_bytes": 30524
+    },
+    "шетка для брекетов.png": {
+      "path": "optimized/4be605e0d5608c88e124.webp",
+      "original_bytes": 1552972,
+      "optimized_bytes": 48898
+    },
+    "шприц.jpg": {
+      "path": "optimized/eba0a45ea62a73b6aa51.webp",
+      "original_bytes": 215427,
+      "optimized_bytes": 206718
+    },
+    "щель.png": {
+      "path": "optimized/c6b0063d53b74cf0bf42.webp",
+      "original_bytes": 162660,
+      "optimized_bytes": 7976
+    }
+  }
+}
