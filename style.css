@@ -162,16 +162,23 @@ table:not(.cost) td:first-child {width:25%}
 }
 
 /* Portfolio: reading measure, chapter sources and navigation */
-.portfolio-page {max-width:1050px}
+.portfolio-page {max-width:1050px;font:18px/1.45 Georgia,'Times New Roman',serif}
+.portfolio-page .lead,.portfolio-page .conclusion {line-height:1.35}
+.portfolio-page .article > p,.portfolio-page .row > p {margin-bottom:20px}
+.portfolio-page h1,.portfolio-page h2,.portfolio-page h3,.portfolio-page h4,.portfolio-page .paragraph-heading {font-family:Arial,sans-serif}
+.portfolio-page h1 {letter-spacing:0;line-height:1.12}
+.portfolio-page .reader-intro {line-height:1.45}
+.portfolio-page .author,.portfolio-page .disclaimer {font-family:Arial,sans-serif}
 .portfolio-page .reader-intro {margin:0 0 34px;padding:24px 26px;background:#f3f8f8;border-left:3px solid var(--personal);border-radius:0 10px 10px 0}
 .portfolio-page .reader-intro p {margin:0 0 14px}
 .portfolio-page .reader-intro p:last-child {margin:0}
-.portfolio-page .section-sources {clear:right;margin:24px 0 38px;padding:17px 0 0;border-top:1px solid var(--line);font:14px/1.45 Arial,sans-serif}
-.portfolio-page .section-sources h3 {font-size:15px;line-height:1.35;margin:0 0 13px;color:var(--heading-dark)}
+.portfolio-page .section-sources {clear:right;margin:24px 0 38px;padding:17px 0 0;border-top:1px solid var(--line);font:15px/1.4 Arial,sans-serif}
+.portfolio-page .section-sources h3 {font-size:16px;line-height:1.35;margin:0 0 13px;color:var(--heading-dark)}
 .portfolio-page .section-source-list {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 26px;align-items:start}
 .portfolio-page .section-source-list p {margin:0;min-width:0}
 .portfolio-page .section-source-list a {text-underline-offset:2px}
-.portfolio-page .portfolio-toc {font:14px/1.45 Arial,sans-serif;margin:0 0 28px}
+.portfolio-page .portfolio-toc {font:14px/1.45 Arial,sans-serif;margin:0 0 40px}
+.portfolio-page .portfolio-toc + .lead {margin-top:32px}
 .portfolio-page .portfolio-toc summary {cursor:pointer;color:var(--heading-dark);font-weight:700}
 .portfolio-page .portfolio-toc ul {margin:12px 0 0}
 .portfolio-page .portfolio-toc li {margin:0}
