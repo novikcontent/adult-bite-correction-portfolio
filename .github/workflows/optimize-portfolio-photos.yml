@@ -1,0 +1,83 @@
+name: Optimize portfolio photos
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/optimize-portfolio-photos.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  optimize:
+    if: github.repository == 'novikcontent/adult-bite-correction-portfolio'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - name: Create smaller copies without changing originals
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from html.parser import HTMLParser
+          from urllib.parse import unquote
+          from PIL import Image, ImageOps
+          import hashlib, json
+          class Sources(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.paths = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'img':
+                      src = dict(attrs).get('src', '')
+                      p = Path(unquote(src))
+                      if p.is_file() and p.suffix.lower() in {'.jpg','.jpeg','.png','.webp'}:
+                          self.paths.add(p)
+          sources = Sources()
+          for html in ('index.html','braces.html'):
+              sources.feed(Path(html).read_text(encoding='utf-8'))
+          out = Path('optimized')
+          out.mkdir(exist_ok=True)
+          mapping = {}
+          before = after = 0
+          for p in sorted(sources.paths):
+              size = p.stat().st_size
+              before += size
+              if size <= 100000:
+                  after += size
+                  continue
+              target = out / (hashlib.sha256(str(p).encode()).hexdigest()[:20] + '.webp')
+              with Image.open(p) as original:
+                  im = ImageOps.exif_transpose(original)
+                  if getattr(im, 'is_animated', False):
+                      after += size
+                      continue
+                  detail = any(s in p.name.lower() for s in ('кт','снимок','выписка','планирован','брошюр','рассечен','рентген','слепки','прикус'))
+                  limit = 2400 if detail else 1600
+                  im.thumbnail((limit,limit), Image.Resampling.LANCZOS)
+                  im = im.convert('RGBA' if 'A' in im.getbands() or 'transparency' in im.info else 'RGB')
+                  im.save(target,'WEBP',quality=94 if detail else 86,method=6)
+              with Image.open(target) as check:
+                  check.verify()
+              new_size = target.stat().st_size
+              if new_size >= size:
+                  target.unlink()
+                  after += size
+                  continue
+              mapping[str(p)] = {'path':str(target),'original_bytes':size,'optimized_bytes':new_size}
+              after += new_size
+          report = {'count':len(mapping),'before_bytes':before,'after_bytes':after,'files':mapping}
+          (out/'manifest.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+          print(f"Optimized {len(mapping)} files: {before} -> {after} bytes")
+          PY
+      - name: Save optimized copies
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add optimized/
+          if ! git diff --cached --quiet; then
+            git commit -m "Add optimized portfolio photo copies"
+            git push origin HEAD:main
+          fi
