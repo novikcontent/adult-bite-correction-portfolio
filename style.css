@@ -190,7 +190,7 @@ table:not(.cost) td:first-child {width:25%}
 .portfolio-nav-ready .portfolio-page .portfolio-toc details[open] {width:min(300px,calc(100vw - 32px))}
 .portfolio-nav-ready .portfolio-page .portfolio-toc ul {max-height:calc(70vh - 45px);overflow-y:auto;overscroll-behavior:contain}
 @media(min-width:1440px) {
-  .portfolio-nav-ready .portfolio-page .portfolio-toc {top:64px;bottom:auto;right:max(12px,calc((100vw - 1050px)/2 - 184px));width:168px;font-size:13px}
+  .portfolio-nav-ready .portfolio-page .portfolio-toc {top:64px;bottom:auto;right:max(12px,calc((100vw - 1036px)/2 - 178px));width:168px;font-size:13px}
   .portfolio-nav-ready .portfolio-page .portfolio-toc details,.portfolio-nav-ready .portfolio-page .portfolio-toc details[open] {width:100%;padding:0;border:0;border-radius:0;box-shadow:none;background:transparent}
   .portfolio-nav-ready .portfolio-page .portfolio-toc ul {max-height:calc(100vh - 125px)}
 }
@@ -200,4 +200,9 @@ table:not(.cost) td:first-child {width:25%}
   .portfolio-page .section-source-list {grid-template-columns:minmax(0,1fr);gap:10px}
   .portfolio-page .section-sources {margin:20px 0 30px}
   .portfolio-nav-ready .portfolio-page .portfolio-toc {right:12px;bottom:12px}
+}
+
+/* Portfolio desktop spacing: 40px to notes, 46px to navigation. */
+@media(min-width:951px) {
+  .portfolio-page {max-width:1036px;--gap:40px}
 }
